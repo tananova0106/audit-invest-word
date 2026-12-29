@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b36">
+<title>Твоє слово року — AUDIT-INVEST</title>
+<style>
+:root{--navy:#101b36;--navy2:#1c3158;--gold:#f3cf78;--gold2:#ffe9ad;--white:#fffaf0;--muted:#d5deed}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--white);font-family:Arial,Helvetica,sans-serif;background:radial-gradient(ellipse at 50% -15%,#536b98 0,transparent 42%),radial-gradient(circle at 8% 85%,#684b75 0,transparent 27%),linear-gradient(145deg,#0c1429,var(--navy2) 55%,#111a35);display:flex;align-items:center;justify-content:center;padding:22px}
+body:before,body:after{content:"✦  ·  ✧      ·     ✦       ·     ✧";position:fixed;color:#f6d98b55;letter-spacing:1.2rem;font-size:20px;pointer-events:none;animation:twinkle 4s ease-in-out infinite alternate}
+body:before{top:8%;left:4%}body:after{bottom:9%;right:2%;animation-delay:1.4s}
+@keyframes twinkle{from{opacity:.25;transform:translateY(0)}to{opacity:.9;transform:translateY(-9px)}}
+main{width:min(760px,100%);text-align:center;position:relative;z-index:1}
+.brand{display:inline-flex;align-items:center;gap:9px;color:var(--gold);font-size:.78rem;letter-spacing:.18em;font-weight:800}
+.brandmark{width:30px;height:30px;border:1px solid #f3cf7888;border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;font-size:17px}
+.kicker{color:var(--muted);font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;margin-top:22px}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.5rem,8vw,5rem);line-height:.98;margin:12px 0 14px;color:#fff4d4;text-shadow:0 5px 28px #0006}
+.subtitle{max-width:560px;margin:0 auto 28px;color:var(--muted);font-size:1rem;line-height:1.6}
+.panel{position:relative;border:1px solid #f3cf7866;border-radius:30px;padding:clamp(24px,6vw,48px) 18px 28px;background:linear-gradient(145deg,#ffffff18,#ffffff08);box-shadow:0 25px 80px #050b1d80,inset 0 1px #ffffff24;backdrop-filter:blur(12px);overflow:hidden}
+.panel:before{content:"";position:absolute;inset:8px;border:1px solid #ffffff12;border-radius:23px;pointer-events:none}
+.mini-label{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.word{min-height:140px;display:flex;align-items:center;justify-content:center;padding:8px;font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.2rem,9vw,4.7rem);font-weight:bold;color:var(--gold2);text-shadow:0 5px 25px #0007;overflow-wrap:anywhere;position:relative;z-index:1}
+.word.spinning{filter:blur(.45px);transform:scale(.99)}
+.word.reveal{animation:reveal .75s cubic-bezier(.2,.9,.2,1) both}
+@keyframes reveal{0%{opacity:.2;transform:scale(.65) rotate(-3deg);filter:blur(9px)}65%{opacity:1;transform:scale(1.08) rotate(1deg);filter:blur(0)}100%{transform:scale(1)}}
+.hint{min-height:25px;color:#dbe3f1;font-size:.92rem;margin:4px 0 22px}
+button{font:inherit;border:0;cursor:pointer;transition:transform .15s,filter .15s}
+button:active{transform:scale(.97)}
+.primary{position:relative;z-index:2;min-width:min(270px,90%);padding:17px 28px;border-radius:999px;color:#2c2340;font-weight:900;font-size:1rem;letter-spacing:.04em;background:linear-gradient(135deg,#fff0bb,#e8bd5f);box-shadow:0 9px 28px #0005,0 0 0 5px #f3cf7818}
+.primary:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.secondary{padding:11px 17px;border-radius:999px;color:#fff;background:#ffffff14;border:1px solid #ffffff42;font-size:.88rem}
+.result{display:none;max-width:540px;margin:22px auto 0;padding:19px 17px;border:1px solid #f3cf7877;border-radius:18px;background:#0b1429d9;line-height:1.6;animation:fade .5s ease}
+.result strong{display:block;color:var(--gold2);font-family:Georgia,serif;font-size:1.45rem;margin:6px 0}
+.result .wish{color:#f4f0e7}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.confetti{position:fixed;top:-20px;width:9px;height:15px;z-index:10;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(760deg);opacity:.85}}
+details{max-width:610px;margin:20px auto 0;text-align:left;background:#ffffff0d;border:1px solid #ffffff25;border-radius:17px;padding:13px 16px}
+summary{cursor:pointer;color:#fff0c5;font-weight:700}
+textarea{display:block;width:100%;min-height:160px;margin-top:12px;padding:12px;border-radius:12px;border:1px solid #ffffff44;background:#101b36;color:#fff;font:inherit;line-height:1.5}
+.small{font-size:.8rem;color:#c4d0e3;line-height:1.5;margin:9px 0}
+footer{margin-top:24px;color:#b9c7dc;font-size:.76rem;letter-spacing:.05em}
+@media(max-width:480px){body{padding:16px}.panel{border-radius:23px}.word{min-height:118px}.subtitle{font-size:.94rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><span class="brandmark">A</span> AUDIT-INVEST</div>
+  <div class="kicker">✨ Новорічна гра-передбачення ✨</div>
+  <h1>Твоє слово<br>року</h1>
+  <p class="subtitle">На мить відпусти всі думки, зосередься на бажанні й дозволь випадку обрати для тебе особливе слово.</p>
+  <section class="panel" aria-live="polite">
+    <div class="mini-label">Твоє передбачення</div>
+    <div id="word" class="word">Що готує рік?</div>
+    <div id="hint" class="hint">Натисни кнопку — і слова закрутяться!</div>
+    <button id="mainBtn" class="primary">ВПІЙМАТИ СВОЄ СЛОВО ✨</button>
+    <div class="actions">
+      <button class="secondary" id="againBtn" hidden>Спробувати ще раз</button>
+      <button class="secondary" id="shareBtn" hidden>↗ Поділитися словом</button>
+      <button class="secondary" id="soundBtn" aria-pressed="false">♫ Звук вимкнено</button>
+    </div>
+    <div id="result" class="result"></div>
+  </section>
+  <details>
+    <summary>⚙️ Налаштувати слова (для організатора)</summary>
+    <p class="small">Введи свої слова або фрази — кожне з нового рядка. Натисни «Зберегти». Для власних слів буде універсальне побажання.</p>
+    <textarea id="wordsInput" spellcheck="false"></textarea>
+    <div class="actions" style="justify-content:flex-start">
+      <button class="secondary" id="saveBtn">Зберегти слова</button>
+      <button class="secondary" id="defaultBtn">Відновити список</button>
+    </div>
+    <div id="saveMsg" class="small"></div>
+  </details>
+  <footer>Нехай цей рік буде роком сильних команд, сміливих ідей і добрих змін 💛</footer>
+</main>
+<script>
+const entries = [
+["Команда","Поруч будуть люди, з якими навіть складні завдання стають посильними. Цінуй колег, підтримуй і надихай — разом ви можете більше!"],
+["Взаємопідтримка","Цього року не доведеться все тягнути самотужки. На допомогу прийдуть колеги, а твоя підтримка стане для когось дуже важливою."],
+["Визнання","Твої зусилля помітять і оцінять. Нехай професійність, відповідальність і щоденна робота отримають заслужене «дякую»."],
+["Розвиток","На тебе чекають нові знання, цікаві завдання та можливість побачити, наскільки більше ти вже вмієш."],
+["Натхнення","Знайдеться ідея, від якої захочеться діяти. Не відкладай її — можливо, саме з неї почнеться щось велике."],
+["Новий рівень","Ти готовий/готова до наступного кроку. Не бійся братися за складніше — твій досвід уже міцніший, ніж здається."],
+["Сміливість","Час спробувати те, на що раніше не наважувався/наважувалася. Нехай сміливість відкриє двері до нових можливостей."],
+["Баланс","Успіх — це не лише виконані завдання. Цього року знайдеться більше часу і для роботи, і для життя поза нею."],
+["Ідея року","Одна твоя думка може змінити звичний процес на краще. Не тримай її при собі — ділися з командою!"],
+["Професійний злет","Твої навички зростатимуть, а задачі ставатимуть цікавішими. Нехай кожен новий виклик додає впевненості."],
+["Нові горизонти","Попереду нові напрями, знайомства й можливості. Дозволь собі вийти за межі звичного."],
+["Успіх","Нехай задумане складається, рішення знаходяться, а результати приємно перевершують очікування."],
+["Подорож","Попереду нові місця, красиві краєвиди й історії, які захочеться згадувати. Не забудь зробити фото!"],
+["Пригода","Трохи спонтанності додасть року яскравих барв. Скажи «так» приємним несподіванкам!"],
+["Гроші","Фінансові можливості зростатимуть, а приємні надходження частіше тішитимуть баланс."],
+["Премія","Нехай твою працю помічають, цінують і винагороджують. І так, приємний бонус ніколи не буває зайвим!"],
+["Відпочинок","У календарі знайдеться місце для повноцінного перезавантаження. І нехай жоден робочий чат не порушить цей план!"],
+["Кохання","Більше тепла, щирих обіймів і моментів поруч із тими, хто робить твоє життя особливим."],
+["Дружба","Поруч будуть люди, з якими можна і посміятися, і поговорити про важливе. Бережи ці зв'язки."],
+["Затишок","Більше вечорів для себе, смачної кави, домашнього тепла й маленьких радощів без приводу."],
+["Несподіванка","Щось приємне станеться саме тоді, коли ти цього не плануватимеш. Залиш трохи місця для дива!"],
+["Легкість","Не все потрібно ускладнювати. Цього року шукай прості рішення, відпускай зайве й частіше усміхайся."],
+["Перемога","Ти подолаєш те, що колись здавалося складним. І обов'язково знайди час відсвяткувати свій результат."],
+["Впевненість","Довіряй своєму досвіду. Ти знаєш і вмієш більше, ніж іноді собі дозволяєш визнати."],
+["Велика мрія","Те, що сьогодні здається далеким, може стати твоїм наступним планом. Почни з маленького кроку."],
+["Нові знайомства","У твоєму житті з'являться цікаві люди. Можливо, серед них буде майбутній друг або важливий партнер."],
+["Гармонія","Нехай у справах буде лад, у думках — ясність, а поруч — люди, з якими добре бути собою."],
+["Творчість","Побачиш звичні речі під новим кутом і знайдеш нестандартний спосіб втілити задумане."],
+["Вдалий момент","Потрібна можливість з'явиться вчасно. Головне — помітити її й не пройти повз."],
+["Сміх","Буде чимало приводів посміятися — бажано разом із колегами, але не під час важливої наради!"],
+["Кава з колегою","Одна невимушена розмова подарує гарну ідею, підтримку або просто дуже потрібну паузу."],
+["Менше дедлайнів","Нехай плани будуть реалістичними, задачі — зрозумілими, а терміни — людяними. Мрія, чи не так?"],
+["Вдалий аудит","Усе зійдеться: документи, цифри, аргументи й навіть графік. Нехай професійні перемоги примножуються!"],
+["Точне влучання","Твої рішення будуть влучними, висновки — переконливими, а уважність до деталей знову стане суперсилою."],
+["Сильний результат","Твій внесок допоможе команді досягти більшого. Нехай спільні результати надихають рухатися далі."],
+["Новий проєкт","На горизонті цікава справа, у якій можна проявити себе, навчитися нового й побачити реальний результат."],
+["Дякую!","Цього року почуєш щире «дякую» — і, можливо, сам/сама скажеш його комусь саме вчасно."],
+["Професійна зірка","Твоя експертність засяє ще яскравіше. Ділися досвідом — він може стати чиїмось важливим стартом."],
+["Час для мрій","Не відкладайте життя на потім. У твоєму році буде простір для бажань, планів і їхнього здійснення."],
+["Сюрприз","Готуйся до приємного повороту подій. Не все найкраще можна внести в календар!"]
+];
+let words=entries.map(e=>e[0]), timer=null, spinning=false, current="", sound=false, audioCtx=null;
+const wordEl=document.getElementById("word"),hintEl=document.getElementById("hint"),mainBtn=document.getElementById("mainBtn"),againBtn=document.getElementById("againBtn"),shareBtn=document.getElementById("shareBtn"),resultEl=document.getElementById("result"),input=document.getElementById("wordsInput");
+input.value=words.join("\n");
+function pick(){let w=words[Math.floor(Math.random()*words.length)];return words.length>1&&w===current?pick():w}
+function beep(){if(!sound)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.connect(g);g.connect(audioCtx.destination);o.frequency.value=480+Math.random()*380;g.gain.setValueAtTime(.025,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+.05);o.start();o.stop(audioCtx.currentTime+.055)}catch(e){}}
+function spin(){if(spinning)return;if(words.length<2){hintEl.textContent="Додай щонайменше два слова у списку нижче.";return}
+ spinning=true;resultEl.style.display="none";againBtn.hidden=true;mainBtn.textContent="ЗУПИНИТИ Й ДІЗНАТИСЯ";hintEl.textContent="Натисни ще раз, щоб зафіксувати слово";wordEl.classList.add("spinning");wordEl.classList.remove("reveal");
+ let delay=48;function tick(){current=pick();wordEl.textContent=current;beep();delay=Math.min(185,delay+4);timer=setTimeout(tick,delay)}tick()}
+function confetti(){const symbols=["✦","✧","•"];for(let i=0;i<55;i++){const el=document.createElement("i");el.className="confetti";el.textContent=symbols[i%3];el.style.left=Math.random()*100+"vw";el.style.color=["#f3cf78","#fff0bb","#f0b6c7","#ffffff"][i%4];el.style.fontSize=(10+Math.random()*13)+"px";el.style.setProperty("--drift",(Math.random()*180-90)+"px");el.style.animationDuration=(2.4+Math.random()*2.2)+"s";document.body.appendChild(el);setTimeout(()=>el.remove(),5000)}}
+function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function getWish(){const found=entries.find(e=>e[0]===current);return found?found[1]:"Нехай це слово стане твоїм добрим орієнтиром. Бажаємо натхнення, приємних подій і здійснення задумів!"}
+function stop(){clearTimeout(timer);spinning=false;wordEl.classList.remove("spinning");void wordEl.offsetWidth;wordEl.classList.add("reveal");againBtn.hidden=false;shareBtn.hidden=false;mainBtn.textContent="ЗАПУСТИТИ ЗНОВУ";hintEl.textContent="Ось воно — твоє слово!";const wish=getWish();resultEl.innerHTML=`✦ ТВОЄ СЛОВО РОКУ ✦<strong>${esc(current)}</strong><div class="wish">${esc(wish)}</div>`;resultEl.style.display="block";confetti()}
+shareBtn.addEventListener("click",async()=>{const message=`Моє слово року від AUDIT-INVEST — «${current}» ✨\n\n${getWish()}\n\nА яке слово випаде тобі?`;try{if(navigator.share){await navigator.share({title:"Моє слово року — AUDIT-INVEST",text:message})}else if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(message);shareBtn.textContent="✓ Текст скопійовано";setTimeout(()=>shareBtn.textContent="↗ Поділитися словом",2200)}else{window.prompt("Скопіюй своє передбачення:",message)}}catch(err){if(err.name!=="AbortError"){window.prompt("Скопіюй своє передбачення:",message)}}});
+mainBtn.addEventListener("click",()=>spinning?stop():spin());
+againBtn.addEventListener("click",()=>{wordEl.textContent="Що готує рік?";wordEl.classList.remove("reveal");hintEl.textContent="Натисни кнопку — і слова закрутяться!";resultEl.style.display="none";againBtn.hidden=true;shareBtn.hidden=true;mainBtn.textContent="ВПІЙМАТИ СВОЄ СЛОВО ✨"});
+document.getElementById("saveBtn").addEventListener("click",()=>{const list=input.value.split(/\n|,/).map(x=>x.trim()).filter(Boolean);if(list.length<2){document.getElementById("saveMsg").textContent="Потрібно щонайменше два слова.";return}words=[...new Set(list)];document.getElementById("saveMsg").textContent=`Збережено: ${words.length} слів. Для доданих слів буде універсальне побажання.`});
+document.getElementById("defaultBtn").addEventListener("click",()=>{words=entries.map(e=>e[0]);input.value=words.join("\n");document.getElementById("saveMsg").textContent="Початковий список відновлено."});
+document.getElementById("soundBtn").addEventListener("click",e=>{sound=!sound;e.currentTarget.textContent=sound?"♫ Звук увімкнено":"♫ Звук вимкнено";e.currentTarget.setAttribute("aria-pressed",String(sound))});
+</script>
+</body>
+</html>
